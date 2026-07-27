@@ -397,7 +397,7 @@ pytest backend/tests/test_orchestrator -v
 ## Clone Repository
 
 ```bash
-git clone https://github.com/sreeks7675/AccessAI.git
+git clone https://github.com/devanshixzz/AccessAI.git
 ```
 
 ---
